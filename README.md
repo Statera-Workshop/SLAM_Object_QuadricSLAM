@@ -8,7 +8,7 @@ Part of the Physical AI Spider Grid (PAI-SG) of the Statera Working Group. **S l
 
 | item | function (Taxonomy) | learning paradigm | evidence_level | S verdict (seed 777) | value (seed 777) | seeds passed |
 |---|---|---|---|---|---|---|
-| QuadricSLAM | `state_spatial.mapping_slam` | non_learning | not_applicable | pass | 0.784 | 1 / 1 |
+| QuadricSLAM | `state_spatial.mapping_slam` | non_learning | not_applicable | pass | 0.784 | 5 / 5 |
 
 ## Method
 
@@ -41,6 +41,12 @@ Value: 1 - ATE / ATE of the reference; ATE = RMS position error after alignment.
 | seed | run | value | reference | minimum | loss first 10 % -> last 10 % | S verdict |
 |---|---|---|---|---|---|---|
 | 777 | `cpu_sl_quadricslam` | 0.784 | 0.000 | 0.300 | - | pass |
+| 778 | `cpu_sl_quadricslam_s778` | 0.867 | 0.000 | 0.300 | - | pass |
+| 779 | `cpu_sl_quadricslam_s779` | 0.847 | 0.000 | 0.300 | - | pass |
+| 780 | `cpu_sl_quadricslam_s780` | 0.873 | 0.000 | 0.300 | - | pass |
+| 781 | `cpu_sl_quadricslam_s781` | 0.975 | 0.000 | 0.300 | - | pass |
+
+All 5 finished seeds: mean 0.869, range 0.784 - 0.975 (failed runs included).
 
 ![true and estimated path, seed 777](trajectory.png)
 

@@ -1,0 +1,35 @@
+{
+  "model": "cpu_sl_quadricslam_s779",
+  "group": "SLAM",
+  "stage": "S-run",
+  "metric": "trajectory_skill",
+  "value": 0.8474422768435504,
+  "baseline": 0.0,
+  "criteria": {
+    "metric_min": 0.3
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2027-01-02 02:38:59",
+  "extra": {
+    "ate_m": 0.08514118506691663,
+    "ate_reference_m": 0.558091608247217,
+    "reference": "odometry",
+    "path_points": 60,
+    "seconds_per_run": 16.9,
+    "light_reimplementation": true,
+    "data": "simulated",
+    "seed": 779,
+    "objects": 12,
+    "box_observations": 652,
+    "median_object_centre_error_m": 0.08494731665285553,
+    "median_centre_error_at_start_m": 0.5321571085588848,
+    "peak_vram_gb": 0.0,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": null,
+  "last10_loss": null,
+  "steps": 0,
+  "gpu_h": 0.009,
+  "end": "2027-01-02 02:39:33"
+}
